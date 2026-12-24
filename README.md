@@ -1,5 +1,9 @@
 # Container Registry in Workers
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 This repository contains a container registry implementation in Workers that uses R2.
 
 It supports all pushing and pulling workflows. It also supports
